@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Impressum und Datenschutz sind noindex und stehen deshalb nicht in der Sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rahmiscafe.de/</loc>
     <lastmod>2026-10-18</lastmod>
+  </url>
+  <url>
+    <loc>https://rahmiscafe.de/impressum</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://rahmiscafe.de/datenschutz</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
