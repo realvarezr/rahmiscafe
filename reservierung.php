@@ -260,10 +260,18 @@ $htmlGast = <<<HTML
     <tr><td align="center" style="padding:20px 32px 0;">
       <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
         <td style="padding:0 6px 10px;">
-          <a href="{$whatsapp}" style="display:inline-block;background:#25D366;color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:16px 20px;white-space:nowrap;">WhatsApp</a>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td bgcolor="#25D366" style="background:#25D366;padding:16px 22px;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;letter-spacing:1px;white-space:nowrap;">
+              <a href="{$whatsapp}" style="color:#FFFFFF;text-decoration:none;text-transform:uppercase;">WhatsApp</a>
+            </td>
+          </tr></table>
         </td>
         <td style="padding:0 6px 10px;">
-          <a href="tel:{$telefonLink}" style="display:inline-block;background:#3B2A20;color:#FFFFFF;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;letter-spacing:1px;text-decoration:none;padding:16px 20px;white-space:nowrap;">{$telefonAnz}</a>
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td bgcolor="#3B2A20" style="background:#3B2A20;padding:16px 22px;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;letter-spacing:1px;white-space:nowrap;">
+              <a href="tel:{$telefonLink}" style="color:#FFFFFF;text-decoration:none;">{$telefonAnz}</a>
+            </td>
+          </tr></table>
         </td>
       </tr></table>
     </td></tr>
