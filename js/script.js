@@ -67,6 +67,25 @@ if (reserveForm) {
     success.setAttribute('tabindex', '-1');
     success.focus();
   });
+
+  // ── Otra reserva: restablecer el formulario ──
+  document.getElementById('newReservation').addEventListener('click', function() {
+    reserveForm.reset();
+    reserveForm.querySelectorAll('input, select, textarea').forEach(field => {
+      field.style.borderColor = '';
+      field.removeAttribute('aria-invalid');
+    });
+    const wrapper = document.getElementById('reserveFormWrapper');
+    document.getElementById('formSuccess').style.display = 'none';
+    formError.hidden = true;
+    reserveForm.style.display = '';
+    wrapper.querySelectorAll('.form-title, .form-subtitle').forEach(el => el.style.display = '');
+    const t = new Date();
+    dateInput.min = [t.getFullYear(), String(t.getMonth() + 1).padStart(2, '0'), String(t.getDate()).padStart(2, '0')].join('-');
+    const first = document.getElementById('fname');
+    if (first) first.focus({ preventScroll: true });
+    wrapper.scrollIntoView({ behavior: smoothBehavior(), block: 'start' });
+  });
 }
 
 // ── Menú hamburguesa (móvil) ──
